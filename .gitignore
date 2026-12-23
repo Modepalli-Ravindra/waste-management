@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+*.log
+
+# Environment & Local DB
+.env
+backend/data/*.db
+
+# Large archives, raw downloads & temporary files
+*.zip
+datasets/raw/
+test_samples/
+
+# Large model binaries (>50MB - kept locally, generated via ml/ scripts)
+backend/weights/resnet50-feat.onnx
+backend/weights/waste_cls.joblib
+backend/weights/best.pt
+
+# OS
+.DS_Store
+Thumbs.db

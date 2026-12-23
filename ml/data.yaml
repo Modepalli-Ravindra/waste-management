@@ -1,0 +1,16 @@
+# YOLOv11 Waste Detection Dataset Configuration
+# Compatible with TrashNet, TACO (remapped), Roboflow Universe YOLO exports, and custom datasets.
+
+path: ../datasets/waste
+train: train/images
+val: val/images
+test: test/images
+
+nc: 6
+names:
+  0: plastic
+  1: paper
+  2: cardboard
+  3: metal
+  4: glass
+  5: organic
